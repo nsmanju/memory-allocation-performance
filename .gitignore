@@ -1,0 +1,15 @@
+# Compiled executables
+direct_heap_allocations
+preallocated_heap
+
+# Object files
+*.o
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
