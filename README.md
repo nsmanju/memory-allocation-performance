@@ -59,5 +59,5 @@ This optimization technique is commonly used in:
 - **Platform**: Linux
 
 ## Author
-
+Nadkalpur Manjunath
 Created as a performance analysis demonstration.
